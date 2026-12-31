@@ -1,41 +1,79 @@
-### Hi
+# Hi, I'm Ana Cláudia! 👋
 
-<!--
-**anacszlia/anacszlia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Student | Software Engineer | AI & Data Enthusiast
 
-Here are some ideas to get you started:
+I'm a Computer Science student at **IFSul**, passionate about building software solutions and solving complex problems through technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning Developing of Software...
-- 👯 I’m looking to collaborate on Google ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns:She/her ...
-- ⚡ Fun fact: I like ...
--->
-<div align="center">
-  <a href="https://github.com/anacszlia">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=anacszlia&show_icons=true&theme=merko&include_all_commits=true&count_private=true"/>
-  <img height="200em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anacszlia&layout=compact&langs_count=7&theme=merko"/>
-</div>
-<div style="display: inline_block"><br>
-  <img align="center" alt="Rafa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Rafa-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Rafa-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Rafa-Cplusplus" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg">
-   <img align="center" alt="Rafa-Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-   
-  
-  ##
-  <div> 
- 	<a href="https://www.twitch.tv/hannahchan0" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" target="_blank"></a>
- <a href="https://discord.gg/anana_ana" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
-  <a href = "mailto:anacsganzerla@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href=www.linkedin.com/in/ana-claudia-sganzerla-526325221/ target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-   
-  </div>
-  
+I have experience developing backend and full-stack applications, working with Artificial Intelligence, Machine Learning, Cloud Computing, and Data Engineering.
+
+I'm particularly interested in software architecture, scalable systems, intelligent applications, and competitive programming.
+
+---
+
+### 🚀 About Me
+
+- 🎓 B.Sc. in Computer Science at IFSul – Brazil.
+- 💻 Experience in Backend and Full Stack Development.
+- 🤖 Working with AI, Machine Learning, and Computer Vision.
+- ☁️ Experience with Cloud Computing and Data Engineering.
+- 🏆 Brazilian Programming Contest 2025 – National Finalist.
+- 🔬 Researching computer vision and embedded systems for environmental monitoring.
+- 🌎 Open to international opportunities and collaborations.
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,typescript,javascript,cpp,java,php](https://skillicons.dev/icons?i=python,typescript,javascript,cpp,java,php)" />
+\</p>
+
+**Backend & Frontend**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=django,nestjs,nodejs,react,nextjs,html,css](https://skillicons.dev/icons?i=django,nestjs,nodejs,react,nextjs,html,css)" />
+\</p>
+
+**AI, Data & Cloud**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,aws,gcp,docker,postgres,mysql,firebase](https://skillicons.dev/icons?i=tensorflow,pytorch,aws,gcp,docker,postgres,mysql,firebase)" />
+\</p>
+
+**Tools**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,linux,vscode,postman](https://skillicons.dev/icons?i=git,github,linux,vscode,postman)" />
+\</p>
+
+---
+
+### 📊 GitHub Statistics
+
+\<div align="center">
+
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=anacszlia&show_icons=true&theme=merko&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=anacszlia\&show_icons=true\&theme=merko\&hide_border=true\&include_all_commits=true)"/>
+
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=anacszlia&layout=compact&theme=merko&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=anacszlia\&layout=compact\&theme=merko\&hide_border=true\&langs_count=8)"/>
+
+\</div>
+
+---
+
+### 🏆 Achievements
+
+- Brazilian Programming Contest 2025 – National Finalist.
+- Brazilian Summer School of Computer Science – Unicamp, 2026.
+- Mathematical and Programming Competition – Unicamp, 2026.
+- Research project in Computer Vision and Environmental Monitoring.
+
+---
+
+### 📫 Let's Connect!
+
+\<p align="left">   \<a href="mailto\:anacsganzerla\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/in/ana-claudia-sganzerla-526325221/](https://www.linkedin.com/in/ana-claudia-sganzerla-526325221/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="[https://github.com/anacszlia](https://github.com/anacszlia)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
+
 ![Snake animation](https://raw.githubusercontent.com/anacszlia/anacszlia/output/github-contribution-grid-snake.svg)
 
