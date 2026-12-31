@@ -7,6 +7,7 @@ I'm a Computer Science student at **IFSul**, passionate about building software 
 I have experience developing backend and full-stack applications, working with Artificial Intelligence, Machine Learning, Cloud Computing, and Data Engineering.
 
 I'm particularly interested in software architecture, scalable systems, intelligent applications, and competitive programming.
+View more details about me in my portfolio: 
 
 ---
 
@@ -56,8 +57,8 @@ I'm particularly interested in software architecture, scalable systems, intellig
 ### 📊 GitHub Statistics
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=anacszlia&show_icons=true&theme=merko"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anacszlia&layout=compact&theme=merko"/>
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=anacszlia&show_icons=true&theme=nord&hide_border=true&include_all_commits=true&rank_icon=github" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=anacszlia&layout=donut&theme=nord&hide_border=true&langs_count=6" />
 </div>
 
 ---
