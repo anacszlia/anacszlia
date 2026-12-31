@@ -1,4 +1,4 @@
-# Hi, I'm Ana Cláudia! 👋
+# Hi, I'm Ana Claudia! 👋
 
 ### Computer Science Student | Software Engineer | AI & Data Enthusiast
 
@@ -22,43 +22,43 @@ I'm particularly interested in software architecture, scalable systems, intellig
 
 ---
 
-### 🛠️ Tech Stack
+<h3>Languages</h3>
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="40"/>
+</p>
 
-**Languages**
+<h3>Backend & Frontend</h3>
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40"/>
+</p>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,typescript,javascript,cpp,java,php](https://skillicons.dev/icons?i=python,typescript,javascript,cpp,java,php)" />
-\</p>
-
-**Backend & Frontend**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=django,nestjs,nodejs,react,nextjs,html,css](https://skillicons.dev/icons?i=django,nestjs,nodejs,react,nextjs,html,css)" />
-\</p>
-
-**AI, Data & Cloud**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch,aws,gcp,docker,postgres,mysql,firebase](https://skillicons.dev/icons?i=tensorflow,pytorch,aws,gcp,docker,postgres,mysql,firebase)" />
-\</p>
-
-**Tools**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,linux,vscode,postman](https://skillicons.dev/icons?i=git,github,linux,vscode,postman)" />
-\</p>
-
----
+<h3>AI, Data & Cloud</h3>
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="55"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="40"/>
+</p>
 
 ### 📊 GitHub Statistics
 
-\<div align="center">
-
-\<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=anacszlia&show_icons=true&theme=merko&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=anacszlia\&show_icons=true\&theme=merko\&hide_border=true\&include_all_commits=true)"/>
-
-\<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=anacszlia&layout=compact&theme=merko&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=anacszlia\&layout=compact\&theme=merko\&hide_border=true\&langs_count=8)"/>
-
-\</div>
+<div align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=anacszlia&show_icons=true&theme=merko"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anacszlia&layout=compact&theme=merko"/>
+</div>
 
 ---
 
@@ -72,8 +72,17 @@ I'm particularly interested in software architecture, scalable systems, intellig
 ---
 
 ### 📫 Let's Connect!
-
-\<p align="left">   \<a href="mailto\:anacsganzerla\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/in/ana-claudia-sganzerla-526325221/](https://www.linkedin.com/in/ana-claudia-sganzerla-526325221/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="[https://github.com/anacszlia](https://github.com/anacszlia)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
+<p align="left">
+  <a href="mailto:anacsganzerla@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  <a href="https://www.linkedin.com/in/ana-claudia-sganzerla-526325221/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/anacszlia">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
 ![Snake animation](https://raw.githubusercontent.com/anacszlia/anacszlia/output/github-contribution-grid-snake.svg)
 
